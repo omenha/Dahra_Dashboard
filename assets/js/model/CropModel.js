@@ -37,8 +37,8 @@ export const CropModel = (() => {
     return {
       labels: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
       series: [
-        { name: 'Production', type: 'line',   data: sliceByPeriod(crop.productionData, state.period) },
-        { name: 'Amount',     type: 'column', data: sliceByPeriod(crop.amountData, state.period), yAxisIndex: 1 }
+        { name: 'Production t,', type: 'line',   data: sliceByPeriod(crop.productionData, state.period) },
+        { name: 'Avg Yield t/f',     type: 'column', data: sliceByPeriod(crop.amountData, state.period), yAxisIndex: 1 }
       ]
     };
   }

@@ -1,5 +1,5 @@
 // assets/js/models/DataSource.js
-import { agriculturalData, locationData, weatherQuarterData } from '../mock/mockData.js';
+import { agriculturalData, locationData, weatherQuarterData } from 'assets/js/processed_data/agriculturalData.js';
 
 export const DataSource = {
   getAgri() { return agriculturalData; },
